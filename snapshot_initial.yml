@@ -1,0 +1,42 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link [ref=e67] [cursor=pointer]:
+      - /url: https://demoqa.com
+      - img [ref=e68]
+  - generic [ref=e5]:
+    - link "Selenium Online Training" [ref=e69] [cursor=pointer]:
+      - /url: https://www.toolsqa.com/selenium-training/
+      - img "Selenium Online Training" [ref=e70]
+    - generic [ref=e8]:
+      - link "Elements" [ref=e9] [cursor=pointer]:
+        - /url: /elements
+        - generic [ref=e11]:
+          - img [ref=e14]
+          - heading "Elements" [level=5] [ref=e17]
+      - link "Forms" [ref=e18] [cursor=pointer]:
+        - /url: /forms
+        - generic [ref=e20]:
+          - img [ref=e23]
+          - heading "Forms" [level=5] [ref=e27]
+      - link "Alerts, Frame & Windows" [ref=e28] [cursor=pointer]:
+        - /url: /alertsWindows
+        - generic [ref=e30]:
+          - img [ref=e33]
+          - heading "Alerts, Frame & Windows" [level=5] [ref=e36]
+      - link "Widgets" [ref=e37] [cursor=pointer]:
+        - /url: /widgets
+        - generic [ref=e39]:
+          - img [ref=e42]
+          - heading "Widgets" [level=5] [ref=e46]
+      - link "Interactions" [ref=e47] [cursor=pointer]:
+        - /url: /interaction
+        - generic [ref=e49]:
+          - img [ref=e52]
+          - heading "Interactions" [level=5] [ref=e55]
+      - link "Book Store Application" [ref=e56] [cursor=pointer]:
+        - /url: /books
+        - generic [ref=e58]:
+          - img [ref=e61]
+          - heading "Book Store Application" [level=5] [ref=e64]
+  - contentinfo [ref=e65]:
+    - generic [ref=e66]: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

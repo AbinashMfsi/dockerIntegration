@@ -1,0 +1,110 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link [ref=e144] [cursor=pointer]:
+      - /url: https://demoqa.com
+      - img [ref=e145]
+  - generic [ref=e6]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]:
+            - img [ref=e15]
+            - text: Elements
+          - img [ref=e20]
+        - list [ref=e23]:
+          - listitem [ref=e24] [cursor=pointer]:
+            - link "Text Box" [ref=e25]:
+              - /url: /text-box
+              - img [ref=e26]
+              - text: Text Box
+          - listitem [ref=e28] [cursor=pointer]:
+            - link "Check Box" [ref=e29]:
+              - /url: /checkbox
+              - img [ref=e30]
+              - text: Check Box
+          - listitem [ref=e32] [cursor=pointer]:
+            - link "Radio Button" [ref=e33]:
+              - /url: /radio-button
+              - img [ref=e34]
+              - text: Radio Button
+          - listitem [ref=e36] [cursor=pointer]:
+            - link "Web Tables" [ref=e37]:
+              - /url: /webtables
+              - img [ref=e38]
+              - text: Web Tables
+          - listitem [ref=e40] [cursor=pointer]:
+            - link "Buttons" [ref=e41]:
+              - /url: /buttons
+              - img [ref=e42]
+              - text: Buttons
+          - listitem [ref=e44] [cursor=pointer]:
+            - link "Links" [ref=e45]:
+              - /url: /links
+              - img [ref=e46]
+              - text: Links
+          - listitem [ref=e48] [cursor=pointer]:
+            - link "Broken Links - Images" [ref=e49]:
+              - /url: /broken
+              - img [ref=e50]
+              - text: Broken Links - Images
+          - listitem [ref=e52] [cursor=pointer]:
+            - link "Upload and Download" [ref=e53]:
+              - /url: /upload-download
+              - img [ref=e54]
+              - text: Upload and Download
+          - listitem [ref=e56] [cursor=pointer]:
+            - link "Dynamic Properties" [ref=e57]:
+              - /url: /dynamic-properties
+              - img [ref=e58]
+              - text: Dynamic Properties
+      - generic [ref=e62] [cursor=pointer]:
+        - generic [ref=e63]:
+          - img [ref=e65]
+          - text: Forms
+        - img [ref=e71]
+      - generic [ref=e75] [cursor=pointer]:
+        - generic [ref=e76]:
+          - img [ref=e78]
+          - text: Alerts, Frame & Windows
+        - img [ref=e83]
+      - generic [ref=e87] [cursor=pointer]:
+        - generic [ref=e88]:
+          - img [ref=e90]
+          - text: Widgets
+        - img [ref=e96]
+      - generic [ref=e100] [cursor=pointer]:
+        - generic [ref=e101]:
+          - img [ref=e103]
+          - text: Interactions
+        - img [ref=e108]
+      - generic [ref=e112] [cursor=pointer]:
+        - generic [ref=e113]:
+          - img [ref=e115]
+          - text: Book Store Application
+        - img [ref=e120]
+    - generic [ref=e122]:
+      - heading "Radio Button" [level=1] [ref=e123]
+      - generic [ref=e124]:
+        - generic [ref=e125]: Do you like the site?
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - radio "Yes" [ref=e129]
+            - generic [ref=e130]: "Yes"
+          - generic [ref=e131]:
+            - radio "Impressive" [ref=e132]
+            - generic [ref=e133]: Impressive
+          - generic [ref=e134]:
+            - radio "No" [disabled]
+            - generic [ref=e135]: "No"
+    - iframe [ref=e148]:
+      - generic [ref=f6e2]:
+        - link "Advertisement" [ref=f6e4] [cursor=pointer]:
+          - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjssJb_oV1IwZDNfA6yIeaJCOGbOwwzkF8pV20i2rnen6BnefjoQH5VffqMpjcY2Po5-ZQJhMeiYIFkGDJctJ0HpY5-XpBB3ePhNXTsX67ExLm7jV4-Vdonalzg3iTi8dlhHb_OMJPolrWnoqhjgxzmBQLaOI0Rkx-umEuPg7lt9TgHEWM-h_lEVe3JW2l1eD9wqJfAnb2rzJ6Is1YJTZSfPBhFtZyS0NRaN-dQTlabELy70YtDbH6EO8NQKNN45DT6Jn1OaYaP1-o6b1NdARnPY8Nx8Cftbfvj4sQroUHTQQ_PNqfDD_-r9rHOsIJJ6gK1Rt34RQA0joV-PkiQXZSdv_2JF2ZsfFhXVQ8t_HihIJhPMDf-X7AxrbhllOBVq4nzQV5sPDD_d4FK99lX1D1yLA5g4VSOvjIPcptqGoX1fU-BOYqdstaqKnuC9IRF5eWWS9-Cxb8kB0_OlVvnNkXa9D2A4eIIW9w1iUMIdMLpMibDwraJEiEx1hLuB8s_uwQQwebe30FPOSVIDSSFRXaTF5xb5wWLhvFPyPnpKAHMXq7vid1Lno6HrGj2QvQCleJqx1VlOwdb7bI1CZWdjMq6dtxAvnUXLQIllEA6vhJMYcxKlCF0dBpwa_z_Gbno7rbaz7cFmjYXNXAzB8nG1s4HthXrGXMU0Ss9OyN_SI07XfYVGJ26rPQPY0OAKq-7w5-9wtyEmlIWKd7P0rxkeRhT0LBvzYXtKYcSJwjjfpvD7m8uhbCPmn_PPngyaz4jJu48_2ZZwiMcdPtYhXNQJzppXvpibEFXLaq6aU2lhJ-suPxY_Yc6UBtRoWIW0BJw6awVSkJ2Z4NkTiMydNv3TXuGo5SM-ijiaWRGYJB1uhqj42cybLiksi8eRwJ3IWSQmej6lHcxITiuoUWe8ljpuO7pl8IumVWfWxSpAdZAmDYTr874HX8_vNAjxo5vadlxG_1ER-J38GWYWUNyrIDoptkHCR7cAllrWUZbb4el86hovKkfKE4Hbuaj8wQfWTknt0QNC5qfhvRPzWpVIv1d9mSm5J9zFOdO2uB8SmepoMBxvGaLxJ7kUvFfYA4k9Or80JGb7dI9Vf0FmdRUgS-oo_JPOA_EGeqzxDGQu4xfOCVSIhSgi6hpx4IWmdqR4XiPKL2VAEp5MkVbvkgA15rIW7QXuw9HW14ulL8WifwPdifH-x6Hr7_HasZz0Q1TS0YbLEMlpi1LEydjPwJIDpUq9X10rKx_SetOLCXX-9G7oEQhlQO2elr4aqdI6hnCC_UnkIOv1bipFeGIsF0EGi2E_aRF7X-keBYsXN6mxcFD0CoYZWHGCW7RNr2Q79uM18sOCT4YpNINEviYonn9086I-XcZ1_N_3Kgxp_UVFY7MKuYU3AEearBMX_nSfrUZDtnXOo7r6MUmJb8nmtMj9a7PfyP9NrWuaPuVKq9ucRLGCGoBmNW67LsVn7-blbT748IpvdJyzU7G3Gskp1vU94lecuA_8DI0c6u8hJP8jFb9XelCZCUy4adDIQzmar2SHEDjmm8PJsq4Q3ztMsxoBDpFDgW1ld7_dIoq4UCNjlM0IBjwu140P2S_AoxMfJ3vx1Meuhz8Fw0uKDrtBtDZQsVHI-3ec7ON0SHb-Yu37XhycDCVdC0JiQJ713hNgp6IvjgZKMFfiZp_OqoKVioXRDYh28k2XEyHVusMdPrqLdF8ttOHobTmb5IYcidy1cGbUGoPdls_lIkMqvCGn_F7Wufjt4UQ&sai=AMfl-YSIa21okR6ChoF8F5Tb0OlroBZ-Wj0J3CKFZ7BjICf492bK8svyLnkoOjlD5waw1JUlq_yqVu3ZAZPAqI9LG-rEHFHpB44yL4x3ZAysDSVp1R_6-sd8yiHFzsHby1kW1ztrNqfdehZCSDa57YWyELosjXloe9VtN1DaaIMxFqrvuJv15WpWwNY6rlFFeMSSzSIAWKlFuWyYk4P3CdNi8_pBO0AnRNJVuNMihCoQoKZQbpzzKm4CYJGR4HF66turucuqVRHhHe7q1rgoDIBnht5kvWzOeZ30bm1eEm7uz_ubDw19kivzrcJuJ1-Rmg40VYuEVmJo_kdsbvTA_73ZiV7Nv8Rq8Jqc0kXzMA0s-DIoyIxkXQ9jhFk-0X9iwrnBeOw1GFypvcmxCHWjPQI3ZutvTNrBr3ABGIJo8mw8PMObm4W4_hU8o3DDrH-WUuQC5Ge-sBqTre2XR5T5tocLwOoCCDCpehA4Jx9-7Mdxzo36ugkORqHg6xBxI0ppFo-_V4k9iHtL0uIv8hlW78Y5IhBqWibfSxfsCosVpHPDCZtDmxSI_XmLnFhu-p7fnRQVJcpYnvwIlXp-w86FDu0IrSHfoGSza3ySJsN4VC4Kvs9tJHaGEms79PN5Vm7QVNE7lmNvg0ZydN5fFL9Lm7r76-Mn8XQd6xAWX-m9EmVlSybU79zLCgOo2Y-_Y56yw83jAF87n4GP8XN1wQiGG2prMmvlpHSaLh_qVjhKJTl_Isj9YKKuk3PIzhggmAqNpFmON3MUFoFJfZjy8KNWOoOa24lpiuRRGYiDqNbqFl8OQA0G0oCSL36aaf65oIz6zcrqJ-9P&sig=Cg0ArKJSzORhtQYp3xnp&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9iaXQubHk&urlfix=1&adurl=https://bit.ly/4v5oLgY%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23720304448
+          - img "Advertisement" [ref=f6e5]
+        - generic [ref=f6e6]:
+          - generic:
+            - img [ref=f6e10] [cursor=pointer]
+            - button [ref=f6e12] [cursor=pointer]:
+              - img [ref=f6e13]
+  - contentinfo [ref=e142]:
+    - generic [ref=e143]: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

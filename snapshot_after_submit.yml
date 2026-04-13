@@ -1,0 +1,117 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link [ref=e157] [cursor=pointer]:
+      - /url: https://demoqa.com
+      - img [ref=e158]
+  - generic [ref=e6]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]:
+            - img [ref=e15]
+            - text: Elements
+          - img [ref=e20]
+        - list [ref=e23]:
+          - listitem [ref=e24] [cursor=pointer]:
+            - link "Text Box" [ref=e25]:
+              - /url: /text-box
+              - img [ref=e26]
+              - text: Text Box
+          - listitem [ref=e28] [cursor=pointer]:
+            - link "Check Box" [ref=e29]:
+              - /url: /checkbox
+              - img [ref=e30]
+              - text: Check Box
+          - listitem [ref=e32] [cursor=pointer]:
+            - link "Radio Button" [ref=e33]:
+              - /url: /radio-button
+              - img [ref=e34]
+              - text: Radio Button
+          - listitem [ref=e36] [cursor=pointer]:
+            - link "Web Tables" [ref=e37]:
+              - /url: /webtables
+              - img [ref=e38]
+              - text: Web Tables
+          - listitem [ref=e40] [cursor=pointer]:
+            - link "Buttons" [ref=e41]:
+              - /url: /buttons
+              - img [ref=e42]
+              - text: Buttons
+          - listitem [ref=e44] [cursor=pointer]:
+            - link "Links" [ref=e45]:
+              - /url: /links
+              - img [ref=e46]
+              - text: Links
+          - listitem [ref=e48] [cursor=pointer]:
+            - link "Broken Links - Images" [ref=e49]:
+              - /url: /broken
+              - img [ref=e50]
+              - text: Broken Links - Images
+          - listitem [ref=e52] [cursor=pointer]:
+            - link "Upload and Download" [ref=e53]:
+              - /url: /upload-download
+              - img [ref=e54]
+              - text: Upload and Download
+          - listitem [ref=e56] [cursor=pointer]:
+            - link "Dynamic Properties" [ref=e57]:
+              - /url: /dynamic-properties
+              - img [ref=e58]
+              - text: Dynamic Properties
+      - generic [ref=e62] [cursor=pointer]:
+        - generic [ref=e63]:
+          - img [ref=e65]
+          - text: Forms
+        - img [ref=e71]
+      - generic [ref=e75] [cursor=pointer]:
+        - generic [ref=e76]:
+          - img [ref=e78]
+          - text: Alerts, Frame & Windows
+        - img [ref=e83]
+      - generic [ref=e87] [cursor=pointer]:
+        - generic [ref=e88]:
+          - img [ref=e90]
+          - text: Widgets
+        - img [ref=e96]
+      - generic [ref=e100] [cursor=pointer]:
+        - generic [ref=e101]:
+          - img [ref=e103]
+          - text: Interactions
+        - img [ref=e108]
+      - generic [ref=e112] [cursor=pointer]:
+        - generic [ref=e113]:
+          - img [ref=e115]
+          - text: Book Store Application
+        - img [ref=e120]
+    - generic [ref=e122]:
+      - heading "Text Box" [level=1] [ref=e123]
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - generic [ref=e128]: Full Name
+          - textbox "Full Name" [ref=e130]: John Doe
+        - generic [ref=e131]:
+          - generic [ref=e133]: Email
+          - textbox "name@example.com" [ref=e135]: john.doe@example.com
+        - generic [ref=e136]:
+          - generic [ref=e138]: Current Address
+          - textbox "Current Address" [ref=e140]: 123 Main St
+        - generic [ref=e141]:
+          - generic [ref=e143]: Permanent Address
+          - textbox [ref=e145]: 456 Elm St
+        - button "Submit" [active] [ref=e148] [cursor=pointer]
+        - generic [ref=e163]:
+          - paragraph [ref=e164]: Name:John Doe
+          - paragraph [ref=e165]: Email:john.doe@example.com
+          - paragraph [ref=e166]: Current Address :123 Main St
+          - paragraph [ref=e167]: Permananet Address :456 Elm St
+    - iframe [ref=e161]:
+      - generic [ref=f7e2]:
+        - link "Advertisement" [ref=f7e4] [cursor=pointer]:
+          - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjssPdfrZSuFX5bHAfyHFeHVWrCX-jNuy0IhqL4dptGlGZy7EwignqGWAA3QA4zqAAHIOI4vmzIdaG8fPJzI9LVxJ9Xh8mWhzQHrZVI3SgREqXlmXZbPxlYRbWRnws8Zb3bYBDg3QPLRGPsxL3VYy3S8PbV2Kq8BXxsrK-go4Kb7fRxd2Rg2b6DtRbEKxNsNgojoIRo2pboeRL7HEg35jpUEpbyJkL91-XflmLN0ICSAyLk109K-TNmUhs57rkRqaOi54AHQyZYosxTAvRLjV3JJhcADuIxb7k4iTtRvpvG1aCId_atG8L0bZlcI-jJsWR7RNTFZTUeYzYNVgKLRD7VGcGG7NZluINF6rpe-fBYeb6VRddbkthIb1cL38y0ND71KzTyaiheQ0CEI7O7D4EQRJULUrEEchDT4-bbc5EkuLDugxuVbMzg8g5yORwvzoVQSTMSBueVYCJao5RCssErxZXap7q9AHx6uaichkcGLcuz7epwjmr6aViHObh-W9HuDsAoOobJ595BTDzGzvVxnA6n_cfmUHRVXaRVKWxxDsr1DdYmKq8GC6H2h3ZMNjBAbi8c8XIvsfg8_2lCdd-2v9stCZ7EmMy2iBeyd4rUTAW8NkOJyF5w6Xx93dk8GRJKb8ZubmkTvpJKn9m5504G-kNCH-8p8NEeVMCSMwB84-rN_mXE7SkQQHINbQfxSojXGHSsdegrRCT6J-vPPWVBuMz320Znil6my3F-yB8wUDw6z7sWCtZ3qXG5dZSZKiHPniWF-29Xf5Fya4R8nSFmi897vHmtThG070scm1EM5umqC7MxWh6HVHFDVR8paMV-ICjKYd_UFAgSMcXlyeTjxhUyNKo0ouusz7ZTI5EEQf7LD-J1cJts_rfqgsLwJFu4DedpKLE_nftqQPZb5Km-t_9lcT5ObyHxic27ziI3QxhI1r2MUUlxhPSRAmvB99zDj2wDhU-0NKInt2rb7-52AzQdbIfb8gz8HrbO-paqDGUwrOCIVsMSUChpUxdhfKd1uh5ZdaYfUtarwx7SYz82NuEK1SKI8BfJwuHjaXP94gLp-1-n9_Svr2yxIfAE_4OdSaEyTHu79r0bF_pmErBwcB1nIFbz7h4Q-Ibltu7y8FJgS9v1ZlrM1UNa1zk0QisqssorqVccwOe9bcwcBqEEOJamhjUaKGArJKcR9f6y1h956nsPnhFtlQlE2AM5YQ34UWYJpWr5o3bvIuaWiJzTZ3Cvig5Wv79FB6D1eM_rpezl-cCjngDZOTLzyqOvmWfx8kwnNt2sFC5fFJRL7mMk83uXFS514gajmlrOszaNxRioBjmN3_szZuYMOMYHwCHy43qWtzar94JYyduegWDtGR4xpUkN--c0pTyKYw7KezF_YKlFC1JwOBGgzOrc47HZzuQgBr1TVwdpv_W8kD1iIvoKjUEjW82aiPxPooYgfG1rQ_19LXoMTuIhw13yzKeG0MWcGPXOW2kmcGXS9WlXsZzNjmg1mv4Y3fIlF-uzfsj4CCTfyBmwwB-4z8PAXDqMoPKvsUVNSXgR6fsCAGOBrEqls1eS40vtO-TYDYrN8b6qKMgt99tWJ3IAJOuBtWU_B_Cic3IFUFzt4N5uD7A6pDUMivupXGyEex8xM3MDzZn1WHdCMTmUJ63dEEp59A0d12bXTnO2XgRNs7sN65-h5GRtoAjEtSOSjOBO3kHK6STjbNPNMUeehp8J_6sFL2FtUBRiQC2tZdh_JciKw2AkA8bXwQeSfGvYr3xnzuI87zXvfUic-YFO3jX8QoVFxMFPKVfbL6SQDpacx0Nxi7vzprufc8I7jkvXdV8jFDrUp32RSpaJJoYI8&sai=AMfl-YQXqapBMuAn0KJiYfZ6SZ3Sn6K9s1peTazHrEScthu8u8a_Qqd9ryjYipa1-UzEJ-2n4XwatEM3bIh-asKGqO1Ii13ueqLKweyt4HDcZfnkNWPKvMa5QkijvmWJBfdqKF0XbyiU7Ypt7KJ1aFIqpOwrqSb7LYBAv0J2MvaX6C4xVG0kpV60YTtOUsevZA5_MPiI3HJyFv3VvYuo8RIk4kgYSjHLSLmtkWkyCcKhqNu5GkK9iXBXn484TL-0iwcDE87Wv5IrXfs10FPWN795be_ce63Fs1-mCIBjLDFoDOOwzy8xvFLCxQhdD9v_75VuvDV9BOnLBAozo6Q7ezM9dzyPupvZFI4213bCLNmRrbdZb7CNHtnWUnqf9L1StI0AKYdtl67QaH6wL8kmR2hX4uqit9qgFAiZVZsZxzgvlQ-XDvvhCfW5G5sBS8w8sbGUK1gNDQho2mp8KOxrOm-znu89JL2XEDmIngG8xSCE8usbpSZtFN50x076vqRptG1pSNR2Wh_RdfJdTkH1UdDtYYM0B2JZV0FQ8MIOn-PrBP0WjAt6-R7RF1TMymkUwS5PNjGlK0AyTqNsn4lSsofDAWYrzv1WayDpGAcgUFvi7QMR4EUcU1JrNtSdCTs4DH2L_rn20vLQyoemLRJftpnxt5lhlT6balHMwb63fwQ8w4lF_wFdQK72V4rOa10vw8gwpbvVfi1LuIYf7qRyBYhbxt-Y3Cx2Dg7uAXPMtYcJeTO-gDcmylR4_DFRaMqJTJa7wr0M7cGdxRL8QlY2D6ZwWWnEEUAowEc9rqLMTPC0UzbAyoKsxQS_DLZE2bk&sig=Cg0ArKJSzHT6ZMRp9jT_&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9xdWlsbGJvdC5jb20&urlfix=1&adurl=https://quillbot.com/ai-content-detector%3Futm_source%3Ddfa%26utm_medium%3Dcpm%26utm_campaign%3Dawareness_aidetector_cluster1_vs_dv360_display_english_unitedstates%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23681585468
+          - img "Advertisement" [ref=f7e5]
+        - generic [ref=f7e6]:
+          - generic:
+            - img [ref=f7e10] [cursor=pointer]
+            - button [ref=f7e12] [cursor=pointer]:
+              - img [ref=f7e13]
+  - contentinfo [ref=e155]:
+    - generic [ref=e156]: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.
